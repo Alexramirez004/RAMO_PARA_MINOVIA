@@ -1,0 +1,82 @@
+/* Estilos generales */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #ffeb3b, #ff9800);
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  background: #ff5722;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5em;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+main {
+  padding: 40px 20px;
+}
+
+.intro p {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+.ramo {
+  margin: 30px 0;
+  opacity: 0;
+  transform: translateY(50px);
+  animation: aparecer 2s forwards;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ramo-img {
+  width: 80%;
+  max-width: 600px;
+  animation: flotar 3s ease-in-out infinite;
+}
+
+@keyframes flotar {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.mensaje p {
+  font-size: 1.2em;
+  margin-top: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+footer {
+  background: #ff5722;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
